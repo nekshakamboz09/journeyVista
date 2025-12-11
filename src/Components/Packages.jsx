@@ -133,9 +133,9 @@ const Packages = () => (
     ensure unforgettable, immersive, and safe journeys across South Asia.
   </p>
 
-  <div className="grid md:grid-cols-3 gap-10 mt-12">
+  <div className="grid md:grid-cols-3 gap-10 mt-12 ">
 
-    {/* Card 1 */}
+  
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-blue-600">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Educational Value</h4>
       <p className="text-gray-600 text-sm">
@@ -144,7 +144,7 @@ const Packages = () => (
       </p>
     </div>
 
-    {/* Card 2 */}
+  
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-lime-500">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Adventure + Comfort</h4>
       <p className="text-gray-600 text-sm">
@@ -153,7 +153,7 @@ const Packages = () => (
       </p>
     </div>
 
-    {/* Card 3 */}
+
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-rose-500">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Unique Experiences</h4>
       <p className="text-gray-600 text-sm">
@@ -162,7 +162,7 @@ const Packages = () => (
       </p>
     </div>
 
-    {/* Card 4 */}
+
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-indigo-500">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Certified Guides</h4>
       <p className="text-gray-600 text-sm">
@@ -171,7 +171,7 @@ const Packages = () => (
       </p>
     </div>
 
-    {/* Card 5 */}
+   
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-yellow-500">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Affordable & Customizable</h4>
       <p className="text-gray-600 text-sm">
@@ -180,7 +180,7 @@ const Packages = () => (
       </p>
     </div>
 
-    {/* Card 6 */}
+ 
     <div className="bg-white shadow-lg rounded-2xl p-6 border-t-4 border-purple-500">
       <h4 className="text-lg font-semibold mb-2 text-gray-800">Safe & Trusted Travel</h4>
       <p className="text-gray-600 text-sm">

@@ -12,7 +12,7 @@ export const StudentPackage = () => {
         </p>
 
 
-        {/* IMAGE BANNER */}
+       
         <div className="mt-10">
           <img
             src="https://www.educationalschooltrip.com/wp-content/uploads/Mission-of-educational-school-tour.jpg"
@@ -20,7 +20,7 @@ export const StudentPackage = () => {
           />
         </div>
 
-        {/* FEATURES */}
+      
         <div className="grid md:grid-cols-2 gap-8 mt-14">
           <div className="bg-white p-8 rounded-2xl shadow-md">
             <h2 className="text-2xl font-semibold mb-4">What's Included</h2>

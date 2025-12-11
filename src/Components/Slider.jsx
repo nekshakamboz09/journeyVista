@@ -25,21 +25,21 @@ const PackageSlider = () => {
   return (
     <div className="w-full max-w-4xl mx-auto mt-20 relative select-none">
 
-      {/* Title */}
+   
       <h3 className="text-5xl font-bold text-center text-blue-700 mb-6">
         Experience the Journey
       </h3>
 
-      {/* Slider Container */}
+  
       <div className="relative h-64 md:h-80 overflow-hidden rounded-2xl shadow-xl">
         
-        {/* Image */}
+    
         <img 
           src={images[index]}
           className="w-full h-full object-cover transition-all duration-500"
         />
 
-        {/* Left Button */}
+   
         <button 
           onClick={prevSlide}
           className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white 
@@ -48,7 +48,7 @@ const PackageSlider = () => {
           <FaChevronLeft className="text-gray-800 text-xl" />
         </button>
 
-        {/* Right Button */}
+     
         <button 
           onClick={nextSlide}
           className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white 
@@ -58,7 +58,7 @@ const PackageSlider = () => {
         </button>
       </div>
 
-      {/* Dots */}
+      
       <div className="flex justify-center gap-2 mt-4">
         {images.map((_, i) => (
           <div 
