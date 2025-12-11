@@ -2,6 +2,10 @@ import React from 'react'
 import Navbar from './Components/Navbar'
 import {BrowserRouter as Router,Routes,Route} from "react-router-dom";
 import Home from './Components/Home';
+import Packages from './Components/Packages';
+import {StudentPackage} from './Components/StudentPackage';
+import {FamilyPackage} from './Components/FamilyPackage';
+import {SpecialInterestPackage} from './Components/SpecialPackage';
 
 function App() {
   
@@ -11,6 +15,10 @@ function App() {
     <Navbar/>
     <Routes>
       <Route path="/" element={<Home/>}></Route>
+      <Route path="/packages" element={<Packages/>}></Route>
+      <Route path="/packages/student" element={<StudentPackage/>}></Route>
+      <Route path="/packages/family" element={<FamilyPackage/>}></Route>
+      <Route path="/packages/special-interest" element={<SpecialInterestPackage/>}></Route>
     </Routes>
     </Router>
   )

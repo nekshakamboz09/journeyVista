@@ -1,11 +1,11 @@
 import React from 'react'
-import homeBg from '../assets/homeBg.webp'
+
 import { FaUsers, FaEye, FaBullseye } from "react-icons/fa";
 
 const Main=()=>(
     <div className='relative w-full h-[90vh] '>
           <img
-        src={homeBg}
+        src="https://images.pexels.com/photos/35106814/pexels-photo-35106814.jpeg?_gl=1*toztt6*_ga*MTIwODA0MDIyOC4xNzY1NDM5OTA2*_ga_8JE65Q40S6*czE3NjU0Mzk5MDUkbzEkZzEkdDE3NjU0Mzk5MTYkajQ5JGwwJGgw"
         alt="Travel Image"
         className='w-full h-full object-cover brightness-100'/>
 
@@ -25,69 +25,87 @@ const Main=()=>(
     </div>
 );
 
-const Overview=()=>(
-   <div className="w-full bg-blue-50 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] py-20 px-6">
-      
+const Overview = () => (
+  <div className="w-full relative py-24 px-6 bg-blue-50">
 
-      <h2 className="text-5xl font-bold text-center text-blue-700">
+   
+    <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-40"></div>
+    <div className="absolute inset-0 bg-linear-to- from-blue-100/40 to-transparent"></div>
+
+    <div className="relative z-10 max-w-7xl mx-auto">
+
+    
+      <h2 className="text-5xl font-extrabold text-center text-blue-700 drop-shadow-sm">
         Overview
       </h2>
 
-
-      <p className="text-center text-gray-700 max-w-3xl mx-auto mt-4 text-lg leading-relaxed">
-        JourneyVista is dedicated to providing unique historical, cultural, and adventurous 
-        travel experiences across India, Nepal, and Sri Lanka. Our vision and mission reflect 
-        our commitment to creating unforgettable journeys filled with learning and discovery.
+  
+      <p className="text-center text-gray-700 max-w-3xl mx-auto mt-5 text-lg leading-relaxed">
+        JourneyVista brings you vibrant historical, cultural, and adventurous travel
+        experiences across <span className="font-semibold text-blue-700">India, Nepal, and Sri Lanka</span>.  
+        Our mission and vision reflect our passion for creating meaningful explorations
+        filled with learning, thrill, and unforgettable memories.
       </p>
 
-   
-    <div className="max-w-7xl mx-auto mt-14 grid md:grid-cols-3 gap-10">
+ 
+      <div className="mt-16 grid md:grid-cols-3 gap-10">
 
+      
+        <div className="
+          bg-white p-10 rounded-3xl shadow-xl border border-blue-100 
+          hover:shadow-2xl hover:-translate-y-2 transition-all duration-300
+        ">
+          <div className="text-blue-600 text-6xl mb-5">
+            <FaUsers />
+          </div>
+          <h3 className="text-2xl font-semibold mb-3 text-gray-800">
+            Who We Are
+          </h3>
+          <p className="text-gray-600 leading-relaxed">
+            A passionate travel company crafting educational, historical, and adventure-rich
+            experiences for families, students, groups, and explorers across South Asia.
+          </p>
+        </div>
 
-  <div className="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-blue-600
-                  transform transition duration-300 hover:scale-105 hover:shadow-2xl">
-    <div className="text-blue-600 text-5xl mb-4">
-      <FaUsers />
+        <div className="
+          bg-white p-10 rounded-3xl shadow-xl border border-lime-200 
+          hover:shadow-2xl hover:-translate-y-2 transition-all duration-300
+        ">
+          <div className="text-lime-500 text-6xl mb-5">
+            <FaEye />
+          </div>
+          <h3 className="text-2xl font-semibold mb-3 text-gray-800">
+            Our Vision
+          </h3>
+          <p className="text-gray-600 leading-relaxed">
+            To inspire travelers through meaningful journeys that blend culture, heritage,
+            adventure, and immersive learning — creating moments that last forever.
+          </p>
+        </div>
+
+        
+        <div className="
+          bg-white p-10 rounded-3xl shadow-xl border border-rose-200
+          hover:shadow-2xl hover:-translate-y-2 transition-all duration-300
+        ">
+          <div className="text-rose-500 text-6xl mb-5">
+            <FaBullseye />
+          </div>
+          <h3 className="text-2xl font-semibold mb-3 text-gray-800">
+            Our Mission
+          </h3>
+          <p className="text-gray-600 leading-relaxed">
+            To deliver seamless travel enriched with history, hands-on learning, and exciting
+            adventures — all while ensuring comfort, safety, and unforgettable memories.
+          </p>
+        </div>
+
+      </div>
+
     </div>
-    <h3 className="text-2xl font-semibold mb-3">Who We Are</h3>
-    <p className="text-gray-700 leading-relaxed">
-      A passionate tour & travel company offering educational, historical, 
-      and adventure experiences tailored for individuals, families, groups, 
-      and students.
-    </p>
   </div>
-
-
-  <div className="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-lime-500
-                  transform transition duration-300 hover:scale-105 hover:shadow-2xl">
-    <div className="text-lime-500 text-5xl mb-4">
-      <FaEye />
-    </div>
-    <h3 className="text-2xl font-semibold mb-3">Our Vision</h3>
-    <p className="text-gray-700 leading-relaxed">
-      To provide immersive and meaningful travel experiences that blend 
-      culture, heritage, adventure, and learning — creating lifelong memories 
-      for our travelers.
-    </p>
-  </div>
-
-  
-  <div className="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-rose-500
-                  transform transition duration-300 hover:scale-105 hover:shadow-2xl">
-    <div className="text-rose-500 text-5xl mb-4">
-      <FaBullseye />
-    </div>
-    <h3 className="text-2xl font-semibold mb-3">Our Mission</h3>
-    <p className="text-gray-700 leading-relaxed">
-      To deliver seamless journeys enriched with historical knowledge, hands-on 
-      learning, and exciting adventures while ensuring comfort and safety.
-    </p>
-  </div>
-
-</div>
-
-    </div>
 );
+
 
 const Home = () => {
   return (
